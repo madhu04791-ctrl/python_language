@@ -31,5 +31,4 @@ This repository contains my Python programming practice programs. I am learning 
 ## Purpose
 The purpose of this repository is to document my Python learning journey, practise programming regularly, and improve my problem-solving skills.
 
-## Author
-Madhu
+
