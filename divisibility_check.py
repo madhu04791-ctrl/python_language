@@ -1,4 +1,4 @@
-x=int(input("Enter the number:"))
+x=int(input("Enter a number:"))
 if x % 5 == 0 and x % 3 == 0:
     print("The number is divisable by both")
 elif x % 5 == 0 or x % 3 == 0:

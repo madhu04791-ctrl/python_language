@@ -1,5 +1,5 @@
-x=int(input("Enter the first number: "))
-y=int(input("Enter the second number: "))
+x=int(input("Enter a first number: "))
+y=int(input("Enter a second number: "))
 if x>y:
     print("X is the biggest ")
 else:

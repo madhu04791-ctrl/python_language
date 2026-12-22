@@ -1,4 +1,4 @@
-x=int(input("Enter the number: "))
+x=int(input("Enter a number:"))
 if x==0:
     print("the number is zero")
 elif x>0:    

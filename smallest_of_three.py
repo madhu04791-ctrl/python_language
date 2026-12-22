@@ -1,6 +1,6 @@
-x=int(input("Enter the first number:" ))
-y=int(input("Enter the second number:" ))
-z=int(input("Enter the third number:" ))
+x=int(input("Enter a first number:" ))
+y=int(input("Enter a second number:" ))
+z=int(input("Enter a third number:" ))
 if x<y and x<z:
     print("x is the smallest")
 elif y<x and y<z:

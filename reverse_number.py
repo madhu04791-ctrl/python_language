@@ -1,4 +1,4 @@
-x=int(input("Enter the number: "))
+x=int(input("Enter a number: "))
 a=x%10
 b=(x//10)%10
 c=x//100
