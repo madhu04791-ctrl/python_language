@@ -1,34 +1,37 @@
-# Python Programming Practice
+# Python Programming 🐍
 
-## About
-This repository contains my Python programming practice programs. I am learning Python by solving logical problems and improving my programming skills.
+## About This Repository
+This repository contains my Python programming journey. I use this repository to practise Python concepts, solve logical problems, and improve my programming and problem-solving skills.
 
 ## Topics Covered
-- Basic input and output
-- Conditional statements (if, elif, else)
-- Arithmetic operators
-- Logical operators
-- Number-based programs
-- Loops
-- Problem-solving and logical thinking
-
-## Programs
-1. Addition of two numbers
-2. Even or Odd
-3. Largest of two numbers
-4. Positive, Negative or Zero
-5. Divisibility by 3 and 5
-6. Smallest of three numbers
-7. Sum of three digits
-8. Reverse a three-digit number
-9. Palindrome number
+- Python Basics
+- Variables and Data Types
+- Operators
+- Conditional Statements (if, elif, else)
+- Loops (for and while)
+- Number-Based Programs
+- Functions
+- Lists and Tuples
+- Strings
+- Dictionaries and Sets
+- Object-Oriented Programming
+- Problem Solving and Logical Thinking
 
 ## Technologies Used
 - Python 3
 - Visual Studio Code
-- Git and GitHub
+- Git
+- GitHub
 
 ## Purpose
-The purpose of this repository is to document my Python learning journey, practise programming regularly, and improve my problem-solving skills.
+- Learn Python step by step.
+- Practise coding regularly.
+- Improve logical thinking.
+- Develop problem-solving skills.
+- Build practical programming knowledge.
 
+## Repository Structure
+Python programs are organised into separate `.py` files based on their topics.
 
+## Author
+Python Learner
